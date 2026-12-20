@@ -78,20 +78,23 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="761" height="491" alt="image" src="https://github.com/user-attachments/assets/34692e68-f581-44f0-837a-b71b0af8efe1" />
+
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="663" height="910" alt="image" src="https://github.com/user-attachments/assets/4012ca0b-76be-4bbe-9feb-3066f21db4b7" />
+
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="690" height="720" alt="image" src="https://github.com/user-attachments/assets/19fa2d05-8aaa-42b9-827d-287a1a6392ed" />
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="676" height="514" alt="image" src="https://github.com/user-attachments/assets/e890e936-cd5d-4955-8388-e917aa7ff622" />
+
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+A experiência com o DIO Agent foi bem prática. O que mais gostei foi que ele escolhe as skills sozinho conforme a conversa, e na skill de Destravar Desafio ele deu dicas graduais sem entregar o código pronto, o que me fez raciocinar de verdade. Usei o Antigravity IDE como harness e achei a configuração bem tranquila para quem está começando.
